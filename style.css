@@ -1,0 +1,120 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #000000, #0a0a0a, #1a1a1a);
+  color: #fff;
+  text-align: center;
+}
+
+.logo {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 15px;
+  border: 3px solid #ffcc00;
+}
+
+.hero {
+  padding: 50px;
+  background: linear-gradient(135deg, #111, #222, #000);
+}
+
+.hero h1 {
+  font-size: 3rem;
+  margin: 0;
+  color: #ffcc00;
+}
+
+.hero p {
+  margin: 10px 0;
+  font-size: 1.2rem;
+}
+
+.blink {
+  animation: blink 1.5s infinite;
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+
+.btn {
+  display: inline-block;
+  background: #ffcc00;
+  color: #000;
+  padding: 10px 20px;
+  margin-top: 20px;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+nav {
+  background: #000;
+  padding: 10px;
+}
+
+nav a {
+  color: #ffcc00;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: bold;
+}
+
+.products {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px;
+}
+
+.product-card {
+  background: #111;
+  padding: 20px;
+  border-radius: 10px;
+  width: 250px;
+  transition: 0.3s;
+}
+
+.product-card:hover {
+  transform: scale(1.05);
+  background: #222;
+}
+
+.product-card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.sample {
+  font-size: 0.9rem;
+  color: #ccc;
+}
+
+.product-detail {
+  max-width: 900px;
+  margin: 40px auto;
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+  padding: 20px;
+  background: #111;
+  border-radius: 10px;
+}
+
+.product-detail img {
+  max-width: 400px;
+  border-radius: 10px;
+}
+
+.product-detail .info {
+  text-align: left;
+}
+
+footer {
+  background: #000;
+  padding: 15px;
+  margin-top: 30px;
+}
